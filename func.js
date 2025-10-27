@@ -66,6 +66,21 @@ function color(){
     white = !white;  // Toggle between true and false
 }
 // remove the list...
+function removeElement(element){
+    const parent=element.parentNode;
+    if(parent){
+        parent.removeChild(element);
+    }
+}
+
+ul.addEventListener("click",function(e){
+    if(e.target.classList.contains("fa-remove")){
+        const li=e.target.parentNode.parentNode;
+        removeElement(li);
+    }
+
+});
+
 
 
 
